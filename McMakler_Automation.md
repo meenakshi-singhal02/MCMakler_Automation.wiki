@@ -21,4 +21,4 @@ Issues found in website:
 
 - On advertisement edit page when user entering negative price, no warning appearing for 'invalid price' .
 - On advertisement edit page when user entering negative rooms, no warning appearing for 'invalid room'
-- 
+- Scenario 11 functionality is not working: As a user, when I create or edit an advertisement, I can press close the form by pressing escape.
