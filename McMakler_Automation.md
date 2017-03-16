@@ -1,1 +1,16 @@
 Welcome to the MCMakler_Automation wiki!
+
+
+How to set up project:
+
+Pre-requsite:
+- Java
+- Maven- Home andbin path should set under enviroment variables
+- Cucumber plugin in eclipse
+
+
+Steps:
+
+- Download project from git and import it into eclipse.
+- Run pom file: Right click on 'pom.xml' file present in project and run as 'Maven install'
+- Run scenarios: Right click on 'runner.java' file present in project and run as 'Maven install'
