@@ -17,3 +17,8 @@ Steps:
 
 This will run feature files.
 
+Issues found in website:
+
+- On advertisement edit page when user entering negative price, no warning appearing for 'invalid price' .
+- On advertisement edit page when user entering negative rooms, no warning appearing for 'invalid room'
+- 
