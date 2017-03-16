@@ -13,4 +13,7 @@ Steps:
 
 - Download project from git and import it into eclipse.
 - Run pom file: Right click on 'pom.xml' file present in project and run as 'Maven install'
-- Run scenarios: Right click on 'runner.java' file present in project and run as 'Maven install'
+- Run scenarios: Right click on 'runner.java'(file path: src/test/java/McProj/Mc) file present in project and run as 'junit'
+
+This will run feature files.
+
